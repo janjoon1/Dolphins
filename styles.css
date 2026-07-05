@@ -1,0 +1,23 @@
+body{
+    text-align: center;
+    font-family: 'Arial';
+    background-color:rgb(255, 123, 123)
+}
+
+img{
+    width: 200px;
+}
+
+.center-image{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+}
+
+.section-dark{
+    background-color: #b61717;
+    color: white;
+    margin: 40px auto;
+    width: 80%;
+}
